@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Inventio — Products</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <div class="logo">Inventio</div>
+      </a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="products-page">
+      <h1>Products</h1>
+      <p class="lead">Choose a kit or subscribe for monthly experiments</p>
+
+      <div class="products-grid">
+        <article class="product-card">
+          <img src="https://via.placeholder.com/420x240.png?text=Box+Junior" alt="Junior">
+          <h3>Inventio Box Junior</h3>
+          <p>For ages 8–12. Basic physics and chemistry hands-on kits.</p>
+          <div class="product-footer">
+            <div class="price">IDR 120.000</div>
+            <button class="btn primary" data-product="Inventio Box Junior" data-price="120000">Add to Cart</button>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <img src="https://via.placeholder.com/420x240.png?text=Box+Pro" alt="Pro">
+          <h3>Inventio Box Pro</h3>
+          <p>For ages 13–18. Advanced projects and small electronics.</p>
+          <div class="product-footer">
+            <div class="price">IDR 180.000</div>
+            <button class="btn primary" data-product="Inventio Box Pro" data-price="180000">Add to Cart</button>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <img src="https://via.placeholder.com/420x240.png?text=Digital+Kit" alt="Digital">
+          <h3>Inventio Digital Kit</h3>
+          <p>Interactive digital experiments and simulations via app.</p>
+          <div class="product-footer">
+            <div class="price">IDR 60.000/month</div>
+            <button class="btn primary" data-product="Inventio Digital Kit" data-price="60000">Subscribe</button>
+          </div>
+        </article>
+      </div>
+
+      <div class="cart" id="cart">
+        <h4>Your Cart</h4>
+        <ul id="cart-list"></ul>
+        <div id="cart-total"></div>
+        <button id="checkout" class="btn secondary">Checkout via Email</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Inventio</strong>
+        <p>Discover. Build. Innovate.</p>
+      </div>
+      <div class="footer-links">
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="products.html">Products</a>
+      </div>
+      <div class="contact">
+        <p>Email: <a href="mailto:24430100008@dinamika.ac.id">24430100008@dinamika.ac.id</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
